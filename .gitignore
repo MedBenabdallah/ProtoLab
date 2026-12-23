@@ -1,0 +1,42 @@
+# Credentials and host configuration
+.env
+.env.*
+!.env.example
+credentials*.json
+token*.json
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local dependencies and build products
+.venv/
+venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+/frontend/public/blockly-media/
+build/
+*.tsbuildinfo
+.tools/
+bin/
+*.exe
+
+# Generated sketches, backups and working documents
+/backend/workspace/
+backups/
+*.hex
+*.elf
+*.zip
+*.log
+*.pdf
+*.docx
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,51 @@
+{
+  "name": "protolab-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "build:catalog": "node scripts/build-catalog.cjs",
+    "predev": "node scripts/prepare-blockly-media.cjs",
+    "prebuild": "node scripts/prepare-blockly-media.cjs"
+  },
+  "dependencies": {
+    "@fontsource/roboto": "^5.3.1",
+    "@monaco-editor/react": "^4.7.0",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@wokwi/elements": "^0.48.0",
+    "blockly": "^13.5.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.4.10",
+    "lucide-react": "^1.16.0",
+    "monaco-editor": "^0.58.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^3.0.2",
+    "three": "^0.174.0",
+    "troika-three-text": "^0.52.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/three": "^0.174.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^8.4.5"
+  },
+  "overrides": {
+    "monaco-editor": {
+      "dompurify": "3.5.2"
+    }
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-[#0a0d14] dark:text-slate-100 font-sans transition-colors duration-150;
+    user-select: none;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #28334f;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #3d4c73;
+}
+
+/* Wokwi elements rendering tweaks */
+wokwi-arduino-uno,
+wokwi-arduino-mega,
+wokwi-arduino-nano,
+wokwi-attiny85,
+wokwi-esp32-devkit-v1,
+wokwi-pi-pico,
+wokwi-led,
+wokwi-rgb-led,
+wokwi-led-bar-graph,
+wokwi-7segment,
+wokwi-lcd1602,
+wokwi-lcd2004,
+wokwi-ssd1306,
+wokwi-pushbutton,
+wokwi-pushbutton-6mm,
+wokwi-slide-switch,
+wokwi-potentiometer,
+wokwi-slide-potentiometer,
+wokwi-analog-joystick,
+wokwi-hc-sr04,
+wokwi-dht22,
+wokwi-pir-motion-sensor,
+wokwi-photoresistor-sensor,
+wokwi-servo,
+wokwi-buzzer,
+wokwi-resistor {
+  display: block;
+}
+
+/* Engineering grid pattern - Dark mode */
+.engineering-grid {
+  background-size: 20px 20px;
+  background-image:
+    linear-gradient(to right, rgba(40, 51, 79, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(40, 51, 79, 0.35) 1px, transparent 1px);
+}
+
+/* Engineering grid pattern - Light educational mode (soft paper grid, gentle on eyes) */
+.engineering-grid-light {
+  background-size: 20px 20px;
+  background-image:
+    linear-gradient(to right, rgba(203, 213, 225, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 213, 225, 0.45) 1px, transparent 1px);
+}
